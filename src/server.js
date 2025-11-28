@@ -11,8 +11,8 @@ app.use(express.urlencoded({ extended: true }));
 
 
 //database connection
-import connectDB from "./config/db.js";
-connectDB();
+// import connectDB from "./config/db.js";
+// connectDB();
 
 //Routes
 import ContactRoute from './routes/contact.route.js'
